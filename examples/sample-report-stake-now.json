@@ -1,0 +1,40 @@
+{
+  "apr_pct": 6,
+  "audited": true,
+  "breakeven_days": 3.7,
+  "chain": "BSC",
+  "expected_yield_usd": 24.6575,
+  "flags": [
+    {
+      "code": "slashing_low",
+      "deduction": 5,
+      "reason": "Slashing risk is low \u2014 a small part of the stake can still be cut for validator faults."
+    }
+  ],
+  "green_flags": [
+    "Real yield 5.00% (APR 6.00% minus 1.00% inflation) \u2014 beats inflation.",
+    "No lockup \u2014 funds stay flexible.",
+    "No unstake delay \u2014 exit is instant.",
+    "Staking contract or venue is audited.",
+    "Entry and exit fees ($0.50) break even in 3.7 days of yield.",
+    "Validator uptime 99.90% \u2014 reliable."
+  ],
+  "hard_blockers": [],
+  "holder_horizon_days": 180,
+  "lockup_days": 0,
+  "min_stake_usd": 10,
+  "real_yield_pct": 5,
+  "reward_token_same": true,
+  "score": 95,
+  "slashing_risk": "low",
+  "stake_amount_usd": 1000,
+  "staking_type": "liquid",
+  "summary": "BNB on BSC (liquid): APR 6.00%, real yield 5.00%, lockup 0d, unstake 0d, fees $0.50 on $1000.00 staked",
+  "token": "BNB",
+  "token_inflation_pct": 1,
+  "total_fees_usd": 0.5,
+  "unknown_facts": [],
+  "unstake_delay_days": 0,
+  "validator_uptime_pct": 99.9,
+  "verdict": "STAKE NOW"
+}

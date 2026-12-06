@@ -1,0 +1,74 @@
+{
+  "apr_pct": 40,
+  "audited": false,
+  "breakeven_days": 18.2,
+  "chain": "BSC",
+  "expected_yield_usd": 49.3151,
+  "flags": [
+    {
+      "code": "reward_token_differs",
+      "deduction": 5,
+      "reason": "Rewards are paid in a different token than the one staked \u2014 the reward's own price is not scored here."
+    },
+    {
+      "code": "lockup_long",
+      "deduction": 15,
+      "reason": "Lockup 180 days is more than half of your 90-day horizon \u2014 most of your holding time is locked."
+    },
+    {
+      "code": "unstake_delay_medium",
+      "deduction": 10,
+      "reason": "Unstake delay 21 days \u2014 more than a week to exit."
+    },
+    {
+      "code": "slashing_high",
+      "deduction": 25,
+      "reason": "Slashing risk is high \u2014 a validator fault can cut a large share of the stake."
+    },
+    {
+      "code": "exchange_custodial_risk",
+      "deduction": 10,
+      "reason": "Exchange staking is custodial \u2014 the tokens sit with the exchange, not in your wallet."
+    },
+    {
+      "code": "not_audited",
+      "deduction": 15,
+      "reason": "Staking contract or venue is not audited \u2014 the code has no independent review."
+    },
+    {
+      "code": "breakeven_weeks",
+      "deduction": 5,
+      "reason": "Entry and exit fees ($10.00) take 18.2 days of yield to break even."
+    },
+    {
+      "code": "uptime_poor",
+      "deduction": 20,
+      "reason": "Validator uptime 92.00% \u2014 well below 99%, a large share of the reward is missed."
+    }
+  ],
+  "green_flags": [
+    "APR 40.00% at face value (rewards in a different token \u2014 its own inflation not scored) \u2014 comfortably above inflation."
+  ],
+  "hard_blockers": [
+    "Lockup is 180 days but your horizon is only 90 days \u2014 the funds stay locked past the time you need them. Do not stake it."
+  ],
+  "holder_horizon_days": 90,
+  "lockup_days": 180,
+  "min_stake_usd": 100,
+  "real_yield_pct": 40,
+  "reward_token_same": false,
+  "score": 0,
+  "slashing_risk": "high",
+  "stake_amount_usd": 500,
+  "staking_type": "exchange",
+  "summary": "MOON on BSC (exchange): APR 40.00% at face value, lockup 180d, unstake 21d, fees $10.00 on $500.00 staked",
+  "token": "MOON",
+  "token_inflation_pct": 60,
+  "total_fees_usd": 10,
+  "unknown_facts": [
+    "reward_token_same is false \u2014 the reward token's price and inflation were not scored; the real yield above uses the APR at face value."
+  ],
+  "unstake_delay_days": 21,
+  "validator_uptime_pct": 92,
+  "verdict": "DO NOT STAKE"
+}

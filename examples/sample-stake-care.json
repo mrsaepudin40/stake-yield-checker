@@ -1,0 +1,1 @@
+{"apr_pct":18,"as_of":"2026-12-06","audited":true,"chain":"BSC","holder_horizon_days":180,"lockup_days":14,"min_stake_usd":50,"reward_token_same":true,"slashing_risk":"low","stake_amount_usd":1000,"stake_fee_usd":1,"staking_type":"native","token":"CAKE","token_inflation_pct":8,"unstake_delay_days":7,"unstake_fee_usd":1,"validator_uptime_pct":99.5}

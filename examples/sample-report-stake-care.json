@@ -1,0 +1,52 @@
+{
+  "apr_pct": 18,
+  "audited": true,
+  "breakeven_days": 7.3,
+  "chain": "BSC",
+  "expected_yield_usd": 49.3151,
+  "flags": [
+    {
+      "code": "lockup_short",
+      "deduction": 5,
+      "reason": "Lockup 14 days is a small part of your 180-day horizon."
+    },
+    {
+      "code": "unstake_delay_short",
+      "deduction": 5,
+      "reason": "Unstake delay 7 days \u2014 a short wait to exit."
+    },
+    {
+      "code": "slashing_low",
+      "deduction": 5,
+      "reason": "Slashing risk is low \u2014 a small part of the stake can still be cut for validator faults."
+    },
+    {
+      "code": "breakeven_weeks",
+      "deduction": 5,
+      "reason": "Entry and exit fees ($2.00) take 7.3 days of yield to break even."
+    }
+  ],
+  "green_flags": [
+    "Real yield 10.00% (APR 18.00% minus 8.00% inflation) \u2014 comfortably above inflation.",
+    "Staking contract or venue is audited.",
+    "Validator uptime 99.50% \u2014 reliable."
+  ],
+  "hard_blockers": [],
+  "holder_horizon_days": 180,
+  "lockup_days": 14,
+  "min_stake_usd": 50,
+  "real_yield_pct": 10,
+  "reward_token_same": true,
+  "score": 80,
+  "slashing_risk": "low",
+  "stake_amount_usd": 1000,
+  "staking_type": "native",
+  "summary": "CAKE on BSC (native): APR 18.00%, real yield 10.00%, lockup 14d, unstake 7d, fees $2.00 on $1000.00 staked",
+  "token": "CAKE",
+  "token_inflation_pct": 8,
+  "total_fees_usd": 2,
+  "unknown_facts": [],
+  "unstake_delay_days": 7,
+  "validator_uptime_pct": 99.5,
+  "verdict": "STAKE WITH CARE"
+}

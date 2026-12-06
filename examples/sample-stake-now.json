@@ -1,0 +1,1 @@
+{"apr_pct":6,"as_of":"2026-12-06","audited":true,"chain":"BSC","holder_horizon_days":180,"lockup_days":0,"min_stake_usd":10,"reward_token_same":true,"slashing_risk":"low","stake_amount_usd":1000,"stake_fee_usd":0.25,"staking_type":"liquid","token":"BNB","token_inflation_pct":1,"unstake_delay_days":0,"unstake_fee_usd":0.25,"validator_uptime_pct":99.9}
